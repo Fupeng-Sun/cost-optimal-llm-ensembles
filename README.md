@@ -22,7 +22,7 @@ Lean statement). The NQ vote and cost helpers are in `freetext/judging.py`.
 | 9. Export to the paper | | copies the figures and tables into the Overleaf project |
 | 10. Robustness: random orders, fixed explore-then-commit, simple baselines | Section 6.3: `fig:alpha-structure`, `fig:robustness`; Appendix D.3: `tab:simple`, `fig:m1` | `results/<ds>/robustness/`, `figures/robustness/`, `figures/mmlupro/robustness/`, `tables/robustness_*.tex` |
 | 11. Longer streams | not in the paper (a stream of 500,000 MMLU-Pro queries) | `results/mmlupro/long_stream/`, `tables/long_stream_mmlupro.tex` |
-| 12. Further numbers quoted in the paper | Sections 3, 6.3 and 6.4, Appendix D: numbers derived from the saved results | `results/paper_numbers.json` |
+| 12. Further numbers quoted in the paper | Sections 3, 5.5, 6.3 and 6.4, Appendix D: numbers derived from the saved results | `results/paper_numbers.json` |
 | 13. The independence assumption on further data sets | Section 3.2: `tab:further`; Appendix A.2: `tab:further-app` | `results/further/independence_further.csv`, `tables/further_main.tex`, `tables/further_appendix.tex` |
 | 14. Regret as a function of the length of the stream | Section 6.3: `fig:scaling` | `results/<ds>/scaling/`, `figures/scaling/scaling.png` |
 | 15. Regret decomposition: exploration, certification, selection | Section 6.3: `fig:regret` | `results/<ds>/selection/`, `figures/selection/regret.png` |

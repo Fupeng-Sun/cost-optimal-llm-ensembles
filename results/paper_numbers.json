@@ -590,6 +590,46 @@
       }
     }
   },
+  "sec5.5_bound_vs_runs": {
+    "where": "Section 5.5, C_tot - T c(e_dagger) in the certified runs with alpha + Gamma <= 1",
+    "value": {
+      "per_stream": {
+        "mmlupro": {
+          "targets": 13,
+          "runs": 2600,
+          "max_usd": 197.9,
+          "bound_usd": 8375.0,
+          "max_over_bound": 0.0236,
+          "share_negative": 0.2438
+        },
+        "headlines": {
+          "targets": 13,
+          "runs": 2600,
+          "max_usd": 14.8,
+          "bound_usd": 114.9,
+          "max_over_bound": 0.1287,
+          "share_negative": 0.4054
+        },
+        "agnews": {
+          "targets": 13,
+          "runs": 2600,
+          "max_usd": 21.6,
+          "bound_usd": 238.1,
+          "max_over_bound": 0.0905,
+          "share_negative": 0.0769
+        },
+        "nqopen": {
+          "targets": 14,
+          "runs": 2800,
+          "max_usd": 34.7,
+          "bound_usd": 1125.4,
+          "max_over_bound": 0.0309,
+          "share_negative": 0.3079
+        }
+      },
+      "share_negative_all": 0.2594
+    }
+  },
   "sec6.3_scaling": {
     "where": "Section 6.3, stream length T in {25k, ..., 1M}, 20 orders x 30 targets",
     "value": {
