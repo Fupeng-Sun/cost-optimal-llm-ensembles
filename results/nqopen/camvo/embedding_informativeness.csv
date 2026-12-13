@@ -3,31 +3,31 @@ real questions,Llama-3.1-8B-Instruct-Turbo,0.5738232577363466
 real questions,Llama-3.3-70B-Instruct-Turbo,0.5659048451290232
 real questions,Qwen2.5-72B-Instruct-Turbo,0.5212425595238095
 real questions,Qwen2.5-7B-Instruct-Turbo,0.5178761179816579
-real questions,deepseek-v3,0.5733035883125579
-real questions,gemini-1.5-flash-002,0.4783160633366162
-real questions,gemini-1.5-pro-002,0.5845177694350363
-real questions,gemini-2.0-flash,0.6342900419994485
+real questions,deepseek-v3,0.5910103653276865
+real questions,gemini-1.5-flash-002,0.4711184662254825
+real questions,gemini-1.5-pro-002,0.586261045334111
+real questions,gemini-2.0-flash,0.6464308102860479
 real questions,gemma-2-9b-it,0.5560321469157323
-real questions,gpt-4o-2024-08-06,0.6378380901534844
+real questions,gpt-4o-2024-08-06,0.6045926070175132
 real questions,gpt-4o-mini,0.5567497800302679
 real questions,jamba-1.5-mini,0.5533091281517887
 real questions,mistral-nemo,0.5577250926755236
 real questions,nova-lite,0.5607953926564756
 real questions,nova-micro,0.5187249475090665
-real questions,nova-pro,0.5160035366931919
-synthetic (matched donors),Llama-3.1-8B-Instruct-Turbo,0.5950324516383735
-synthetic (matched donors),Llama-3.3-70B-Instruct-Turbo,0.622101230086711
-synthetic (matched donors),Qwen2.5-72B-Instruct-Turbo,0.6459501963029916
-synthetic (matched donors),Qwen2.5-7B-Instruct-Turbo,0.6196288890349401
-synthetic (matched donors),deepseek-v3,0.6355066445182724
-synthetic (matched donors),gemini-1.5-flash-002,0.6666781024639723
-synthetic (matched donors),gemini-1.5-pro-002,0.6532389765922699
-synthetic (matched donors),gemini-2.0-flash,0.5987620725311251
-synthetic (matched donors),gemma-2-9b-it,0.593143434284202
-synthetic (matched donors),gpt-4o-2024-08-06,0.6245845622879415
-synthetic (matched donors),gpt-4o-mini,0.6527781120600413
-synthetic (matched donors),jamba-1.5-mini,0.6484076013940805
-synthetic (matched donors),mistral-nemo,0.6030359412102445
-synthetic (matched donors),nova-lite,0.6166232539017799
-synthetic (matched donors),nova-micro,0.6542956521413681
-synthetic (matched donors),nova-pro,0.6310211946050096
+real questions,nova-pro,0.5344771605406089
+synthetic (matched donors),Llama-3.1-8B-Instruct-Turbo,0.5229283116310054
+synthetic (matched donors),Llama-3.3-70B-Instruct-Turbo,0.48953023730521805
+synthetic (matched donors),Qwen2.5-72B-Instruct-Turbo,0.50269686990288
+synthetic (matched donors),Qwen2.5-7B-Instruct-Turbo,0.5684872671565104
+synthetic (matched donors),deepseek-v3,0.5148849184226222
+synthetic (matched donors),gemini-1.5-flash-002,0.5390804960505183
+synthetic (matched donors),gemini-1.5-pro-002,0.5066187733356452
+synthetic (matched donors),gemini-2.0-flash,0.5491088234573731
+synthetic (matched donors),gemma-2-9b-it,0.4877053602653033
+synthetic (matched donors),gpt-4o-2024-08-06,0.6018423843386972
+synthetic (matched donors),gpt-4o-mini,0.5152447294771584
+synthetic (matched donors),jamba-1.5-mini,0.4944638246738961
+synthetic (matched donors),mistral-nemo,0.5128885305179025
+synthetic (matched donors),nova-lite,0.5309019103810002
+synthetic (matched donors),nova-micro,0.5685778533355544
+synthetic (matched donors),nova-pro,0.559876132983609

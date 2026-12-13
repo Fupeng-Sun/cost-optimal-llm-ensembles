@@ -8,11 +8,19 @@ BENCHMARK = "openai_gpt-4o-2024-08-06"
 
 
 def normalize(s):
-    """SQuAD-style normalization: lower case, no punctuation, no articles, single spaces."""
+    """SQuAD-style normalization: lower case, no punctuation, no articles, single spaces.
+
+    An answer that contains a letter or digit but normalizes to nothing (the blood type "A+",
+    question id179) keeps its lower-cased text, so that it is not mistaken for an empty
+    (invalid) answer. An answer without any letter or digit (e.g. "%") stays empty."""
+    raw = s
     s = s.lower()
     s = "".join(ch for ch in s if ch not in set(string.punctuation))
     s = re.sub(r"\b(a|an|the)\b", " ", s)
-    return " ".join(s.split())
+    out = " ".join(s.split())
+    if not out and any(ch.isalnum() for ch in raw):
+        out = " ".join(raw.lower().split())
+    return out
 
 
 def load_answers():

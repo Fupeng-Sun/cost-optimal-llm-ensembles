@@ -17,21 +17,21 @@ real questions,gpt-4o-mini,0.7621879961507909
 real questions,jamba-1.5-large,0.8137951938125031
 real questions,jamba-1.5-mini,0.7680008264359773
 real questions,textsynth/fairseq_gpt_13B,0.80006857801748
-synthetic (matched donors),Meta-Llama-3-70B-Instruct-Turbo,0.7617108142761266
-synthetic (matched donors),Meta-Llama-3.1-405B-Instruct-Turbo,0.7164931079188878
-synthetic (matched donors),Mistral-7B-Instruct-v0.1,0.8616432587020822
-synthetic (matched donors),Qwen2-72B-Instruct,0.7402752802466821
-synthetic (matched donors),ai21/j1-grande,0.726188054688192
-synthetic (matched donors),ai21/j1-large,0.8421711067952968
-synthetic (matched donors),claude-3-5-sonnet-20240620,0.7224601509580717
-synthetic (matched donors),claude-3-haiku-20240307,0.8233692830842797
-synthetic (matched donors),gemini-1.5-flash,0.737293497598776
-synthetic (matched donors),gemini-1.5-flash-8b,0.7378928637822242
-synthetic (matched donors),gemini-1.5-pro,0.7179271441318458
-synthetic (matched donors),gemma-2-9b-it,0.7387593573031649
-synthetic (matched donors),gpt-4-turbo,0.7079893462539297
-synthetic (matched donors),gpt-4o-2024-08-06,0.7071131558489963
-synthetic (matched donors),gpt-4o-mini,0.7165360859208332
-synthetic (matched donors),jamba-1.5-large,0.7974354799651342
-synthetic (matched donors),jamba-1.5-mini,0.7222967610904854
-synthetic (matched donors),textsynth/fairseq_gpt_13B,0.6264031673093012
+synthetic (matched donors),Meta-Llama-3-70B-Instruct-Turbo,0.7425747790346637
+synthetic (matched donors),Meta-Llama-3.1-405B-Instruct-Turbo,0.6977156969971263
+synthetic (matched donors),Mistral-7B-Instruct-v0.1,0.8529318752639163
+synthetic (matched donors),Qwen2-72B-Instruct,0.7256228459553996
+synthetic (matched donors),ai21/j1-grande,0.7187715513947603
+synthetic (matched donors),ai21/j1-large,0.8351068887165873
+synthetic (matched donors),claude-3-5-sonnet-20240620,0.6987968311774087
+synthetic (matched donors),claude-3-haiku-20240307,0.8107070961883656
+synthetic (matched donors),gemini-1.5-flash,0.7195123224158767
+synthetic (matched donors),gemini-1.5-flash-8b,0.7171678445225181
+synthetic (matched donors),gemini-1.5-pro,0.6991776478765839
+synthetic (matched donors),gemma-2-9b-it,0.720267430926366
+synthetic (matched donors),gpt-4-turbo,0.6866724858052168
+synthetic (matched donors),gpt-4o-2024-08-06,0.6816010626157171
+synthetic (matched donors),gpt-4o-mini,0.6910357132771618
+synthetic (matched donors),jamba-1.5-large,0.7837966059321234
+synthetic (matched donors),jamba-1.5-mini,0.7044541629834042
+synthetic (matched donors),textsynth/fairseq_gpt_13B,0.6144625322848757

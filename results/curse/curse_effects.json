@@ -230,8 +230,8 @@
  },
  "nqopen": {
   "K": 15,
-  "unanimous_correct_real": 0.6588935332193454,
-  "unanimous_correct_ind": 0.33159515983804205,
+  "unanimous_correct_real": 0.6588952735710796,
+  "unanimous_correct_ind": 0.33248287399999266,
   "bare_wrong_real": 0.05467180630190524,
   "bare_wrong_ind": 3.9904371733329234e-05,
   "bare_wrong_by_size": {
@@ -292,7 +292,7 @@
     1.2942177603616547e-13
    ]
   },
-  "overstatement_bare": 0.08716118045517576,
-  "overstatement_unanimity": 0.022826802518809516
+  "overstatement_bare": 0.08649546338737117,
+  "overstatement_unanimity": 0.022566334962591417
  }
 }

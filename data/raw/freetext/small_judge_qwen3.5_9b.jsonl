@@ -17239,3 +17239,7 @@
 {"id": "id984", "a": "10", "b": "12", "raw_a": "10", "raw_b": "12.", "same": false, "response": "no", "prompt_tokens": 64, "output_tokens": 1}
 {"id": "id984", "a": "10", "b": "12 episodes", "raw_a": "10", "raw_b": "12 episodes", "same": false, "response": "no", "prompt_tokens": 64, "output_tokens": 1}
 {"id": "id984", "a": "12", "b": "12 episodes", "raw_a": "12.", "raw_b": "12 episodes", "same": true, "response": "yes", "prompt_tokens": 65, "output_tokens": 1}
+{"id": "id179", "a": "320", "b": "a+", "raw_a": "32.0%", "raw_b": "A+", "same": false, "response": "no", "prompt_tokens": 62, "output_tokens": 1}
+{"id": "id179", "a": "37", "b": "a+", "raw_a": "A+ (37%)", "raw_b": "A+", "same": false, "response": "no", "prompt_tokens": 62, "output_tokens": 1}
+{"id": "id179", "a": "a+", "b": "a0", "raw_a": "A+", "raw_b": "A0", "same": false, "response": "no", "prompt_tokens": 58, "output_tokens": 1}
+{"id": "id179", "a": "a+", "b": "o", "raw_a": "A+", "raw_b": "O+.", "same": false, "response": "no", "prompt_tokens": 58, "output_tokens": 1}

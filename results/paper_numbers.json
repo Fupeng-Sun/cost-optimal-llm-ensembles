@@ -295,16 +295,16 @@
       "nqopen": {
         "team": 3,
         "threshold": 2,
-        "target": 92.3,
-        "predicted": 99.547,
+        "target": 92.4,
+        "predicted": 99.552,
         "realized": 91.4,
-        "shortfall_pp": 0.9,
-        "cost_predicted": 0.5,
+        "shortfall_pp": 1.0,
+        "cost_predicted": 0.49,
         "cost_realized": 0.74,
-        "cheapest_feasible": 1.18,
+        "cheapest_feasible": 1.27,
         "overstatement_pp": 8.15,
-        "mean_overstatement_pp": 5.95,
-        "ratio_to_mean": 1.37
+        "mean_overstatement_pp": 5.89,
+        "ratio_to_mean": 1.385
       }
     }
   },
@@ -383,12 +383,12 @@
         "bare_wrong_four_or_more_independence_max": 0.004,
         "unanimous_correct": [
           65.89,
-          33.16
+          33.25
         ],
-        "unanimous_correct_ratio": 1.987,
+        "unanimous_correct_ratio": 1.982,
         "overstatement_pp": {
-          "bare_majorities": 8.72,
-          "unanimity_rules": 2.28
+          "bare_majorities": 8.65,
+          "unanimity_rules": 2.26
         }
       }
     }
@@ -458,15 +458,15 @@
         "team": 15,
         "threshold": 8,
         "predicted": 99.997,
-        "realized": 91.2,
-        "benchmark": 92.3,
-        "overstatement_pp": 8.797,
-        "mean_overstatement_pp": 5.946,
-        "spearman": -0.7087,
+        "realized": 91.3,
+        "benchmark": 92.4,
+        "overstatement_pp": 8.697,
+        "mean_overstatement_pp": 5.886,
+        "spearman": -0.7113,
         "subsets_pp": {
-          "1": 0.032,
-          "2": 6.998,
-          "4": 9.085
+          "1": 0.002,
+          "2": 6.949,
+          "4": 9.033
         }
       }
     }
@@ -580,13 +580,13 @@
       "nqopen": {
         "runs": 6000,
         "regret_over_benchmark_median": 0.258,
-        "share_overhead": 0.5606,
-        "share_certification": 0.4362,
-        "share_selection": 0.0032,
+        "share_overhead": 0.5595,
+        "share_certification": 0.4372,
+        "share_selection": 0.0033,
         "selection_over_benchmark_median": 0.0,
-        "selection_over_benchmark_q90": 0.00276,
-        "selection_over_benchmark_max": 0.02338,
-        "deployed_is_cheapest_certified": 0.8545
+        "selection_over_benchmark_q90": 0.00361,
+        "selection_over_benchmark_max": 0.03057,
+        "deployed_is_cheapest_certified": 0.8585
       }
     }
   },
@@ -621,13 +621,13 @@
         "nqopen": {
           "targets": 14,
           "runs": 2800,
-          "max_usd": 34.7,
-          "bound_usd": 1125.4,
-          "max_over_bound": 0.0309,
-          "share_negative": 0.3079
+          "max_usd": 34.2,
+          "bound_usd": 1018.4,
+          "max_over_bound": 0.0336,
+          "share_negative": 0.3189
         }
       },
-      "share_negative_all": 0.2594
+      "share_negative_all": 0.2624
     }
   },
   "sec6.3_scaling": {
@@ -1203,12 +1203,12 @@
           "alpha": 0.97
         },
         "nqopen": {
-          "min_margin_pp": 2.6,
+          "min_margin_pp": 2.602,
           "alpha": 0.97
         }
       },
       "min_stream": "nqopen",
-      "min_pp": 2.6
+      "min_pp": 2.602
     }
   },
   "sec6.3_failures": {
@@ -1259,7 +1259,7 @@
       "mmlupro": 12.8,
       "headlines": 14.28,
       "agnews": 10.02,
-      "nqopen": 13.26
+      "nqopen": 13.57
     }
   },
   "sec6.3_fixed_m1_benchmark_share": {
@@ -1384,7 +1384,7 @@
           "mmlupro": 1.0,
           "headlines": 1.0,
           "agnews": 1.0,
-          "nqopen": 0.2
+          "nqopen": 0.205
         },
         "0.90": {
           "mmlupro": 1.0,
@@ -1456,7 +1456,7 @@
       "mmlupro": 2.081,
       "headlines": 3.494,
       "agnews": 3.742,
-      "nqopen": 2.914
+      "nqopen": 2.915
     }
   },
   "sec6.3_certified_vs_cheaper_fixed": {
@@ -1468,12 +1468,12 @@
         {
           "ds": "nqopen",
           "alpha": 0.77,
-          "excess_percent": 31.3
+          "excess_percent": 31.22
         },
         {
           "ds": "nqopen",
           "alpha": 0.78,
-          "excess_percent": 27.39
+          "excess_percent": 27.88
         },
         {
           "ds": "mmlupro",
@@ -1493,7 +1493,7 @@
         {
           "ds": "nqopen",
           "alpha": 0.79,
-          "excess_percent": 6.28
+          "excess_percent": 2.71
         },
         {
           "ds": "mmlupro",
@@ -1520,7 +1520,7 @@
         "mmlupro": 21.76,
         "headlines": 21.1,
         "agnews": 23.52,
-        "nqopen": 15.9
+        "nqopen": 15.86
       },
       "alpha_0_99": {
         "mmlupro": 1.0,
@@ -1583,7 +1583,7 @@
       },
       "nqopen": {
         "cheaper_up_to_alpha": 0.96,
-        "at_0_90": 0.471,
+        "at_0_90": 0.472,
         "above_benchmark_alphas": [
           0.97,
           0.98,
@@ -1591,8 +1591,8 @@
         ],
         "above_max": 1.057,
         "p_star_there": [
-          0.314,
-          0.446
+          0.313,
+          0.448
         ]
       }
     }
@@ -1664,11 +1664,11 @@
       },
       "nqopen 0.77": {
         "model": "nova-micro",
-        "share": 0.165
+        "share": 0.145
       },
       "nqopen 0.78": {
         "model": "nova-micro",
-        "share": 0.01
+        "share": 0.005
       },
       "nqopen 0.79": {
         "model": "nova-micro",
@@ -1718,8 +1718,8 @@
         },
         "nqopen": {
           "runs": 6000,
-          "is_p_star": 0.2143,
-          "within_2_percent_of_envelope": 0.9065,
+          "is_p_star": 0.2153,
+          "within_2_percent_of_envelope": 0.8882,
           "mean_cost_above_benchmark_from_alpha": 0.97
         }
       }
@@ -1731,22 +1731,22 @@
       "pooled": {
         "thrift_agreement": {
           "runs": 24000,
-          "ahead": 0.85,
+          "ahead": 0.8477,
           "tied": 0.0494
         },
         "thrift_accuracy": {
           "runs": 24000,
-          "ahead": 0.8179,
+          "ahead": 0.8158,
           "tied": 0.046
         },
         "camvo_agreement": {
           "runs": 24000,
-          "ahead": 0.8426,
+          "ahead": 0.8434,
           "tied": 0.0004
         },
         "camvo_accuracy": {
           "runs": 24000,
-          "ahead": 0.709,
+          "ahead": 0.7087,
           "tied": 0.0004
         }
       },
@@ -1755,25 +1755,25 @@
           "mmlupro": 1.956,
           "headlines": 1.666,
           "agnews": 1.118,
-          "nqopen": 3.05
+          "nqopen": 3.04
         },
         "thrift_accuracy": {
           "mmlupro": 0.694,
           "headlines": 0.212,
           "agnews": 0.127,
-          "nqopen": 1.984
+          "nqopen": 2.05
         },
         "camvo_agreement": {
           "mmlupro": 6.368,
           "headlines": 2.718,
           "agnews": 0.924,
-          "nqopen": 5.854
+          "nqopen": 5.917
         },
         "camvo_accuracy": {
           "mmlupro": 2.22,
           "headlines": 0.069,
           "agnews": 0.22,
-          "nqopen": 4.048
+          "nqopen": 4.168
         }
       }
     }
@@ -1826,7 +1826,7 @@
         "camvo_k_min": 3,
         "camvo_benchmark_queried": 0.782,
         "certified_first_alpha_above_95": 0.88,
-        "certified_agreement": 96.443,
+        "certified_agreement": 96.438,
         "certified_cost_ratio": 0.389
       }
     }
@@ -1904,41 +1904,42 @@
           }
         },
         "nqopen": {
+          "0.72": {
+            "thrift": 0.515,
+            "exploration_share": 0.888,
+            "camvo": 0.99
+          },
           "0.73": {
-            "thrift": 0.66,
+            "thrift": 0.69,
             "exploration_share": 0.904,
-            "camvo": 0.98
+            "camvo": 0.99
           },
           "0.74": {
-            "thrift": 0.86,
+            "thrift": 0.895,
             "exploration_share": 0.905,
-            "camvo": 0.975
+            "camvo": 0.985
           },
           "0.75": {
-            "thrift": 0.94,
+            "thrift": 0.965,
             "exploration_share": 0.919,
             "camvo": 0.885
           },
           "0.76": {
-            "thrift": 0.945,
+            "thrift": 0.94,
             "exploration_share": 0.904,
-            "camvo": 0.59
+            "camvo": 0.555
           },
           "0.77": {
-            "thrift": 0.825,
+            "thrift": 0.87,
             "exploration_share": 0.601
           },
           "0.70": {
-            "camvo": 0.99,
+            "camvo": 1.0,
             "exploration_share": 0.868
           },
           "0.71": {
-            "camvo": 0.98,
+            "camvo": 0.99,
             "exploration_share": 0.887
-          },
-          "0.72": {
-            "camvo": 0.98,
-            "exploration_share": 0.888
           }
         }
       },
@@ -2034,7 +2035,7 @@
         "m1": 250
       },
       "nqopen": {
-        "value": 0.0559,
+        "value": 0.0578,
         "alpha": 0.97,
         "m1": 250
       }
@@ -2153,9 +2154,9 @@
     "where": "Appendix D.1 and tab:frontier, cost ratio synthetic / real, Natural Questions",
     "value": {
       "all levels": {
-        "min": 0.74,
-        "max": 1.55,
-        "levels": 68
+        "min": 0.746,
+        "max": 1.488,
+        "levels": 69
       }
     }
   },
