@@ -590,8 +590,8 @@
       }
     }
   },
-  "sec5.5_bound_vs_runs": {
-    "where": "Section 5.5, C_tot - T c(e_dagger) in the certified runs with alpha + Gamma <= 1",
+  "extra_bound_vs_runs": {
+    "where": "Not in the paper (Section 5.3, referee replies): C_tot - T c(e_dagger) in the certified runs with alpha + Gamma <= 1",
     "value": {
       "per_stream": {
         "mmlupro": {
