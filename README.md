@@ -18,7 +18,7 @@ Lean statement). The NQ vote and cost helpers are in `freetext/judging.py`.
 | 5. The certified lookahead algorithm | full tables below: `tables/alpha_structure_<ds>.tex`; Section 5.5: the constants of the bounds | `results/<ds>/lookahead/` (constants in `theory_constants.json`), `tables/alpha_structure_<ds>.tex` |
 | 6. ThriftLLM and the hindsight envelope | Section 6.4: the envelope in `fig:comparison`; Appendix D.2 | `results/<ds>/thriftllm/` |
 | 7. CaMVo and the comparison on one order | Appendix D.2: `fig:camvo-knob`, `fig:embedding` | `results/<ds>/camvo/` |
-| 8. Summary tables | Section 6.4: `tab:counts`; full tables below: `tables/matched_cost_all.tex`; comparison supplement: `tab:camvo-grid` | `tables/*.tex` |
+| 8. Summary tables | Section 6.4: `tab:counts`; Appendix D.1: `tab:models-news`, `tab:models-nq`; full tables below: `tables/matched_cost_all.tex`; comparison supplement: `tab:camvo-grid` | `tables/*.tex` |
 | 9. Export to the paper | | copies the figures and tables into the Overleaf project |
 | 10. Robustness: random orders, fixed explore-then-commit, simple baselines | Section 6.3: `fig:alpha-structure`, `fig:robustness`; Appendix D.3: `tab:simple`, `fig:m1` | `results/<ds>/robustness/`, `figures/robustness/`, `figures/mmlupro/robustness/`, `tables/robustness_*.tex` |
 | 11. Longer streams | not in the paper (a stream of 500,000 MMLU-Pro queries) | `results/mmlupro/long_stream/`, `tables/long_stream_mmlupro.tex` |
