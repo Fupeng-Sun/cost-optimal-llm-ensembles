@@ -1043,18 +1043,18 @@
           {
             "T": 25000,
             "m_dagger": 2428,
-            "regret_cert": 0.3576,
-            "regret_fixed": 0.467,
+            "regret_cert": 0.3578,
+            "regret_fixed": 0.4664,
             "m_tau_median": 1440.0,
             "m_tau_q10": 1000.0,
             "m_tau_q90": 2428.0,
-            "at_cap": 0.205,
+            "at_cap": 0.2017,
             "below_target": 0,
             "runs": 600,
-            "cost_cert": 0.4124,
-            "regret_at_least_5pp": 0.2864,
-            "regret_1_to_5pp": 0.3863,
-            "regret_below_1pp": 0.6158,
+            "cost_cert": 0.4107,
+            "regret_at_least_5pp": 0.2861,
+            "regret_1_to_5pp": 0.3828,
+            "regret_below_1pp": 0.6074,
             "m_tau_at_least_5pp": 1200.0,
             "m_tau_1_to_5pp": 1728.0,
             "m_tau_below_1pp": 1440.0
@@ -1062,18 +1062,18 @@
           {
             "T": 50000,
             "m_dagger": 3874,
-            "regret_cert": 0.2619,
-            "regret_fixed": 0.3619,
+            "regret_cert": 0.2627,
+            "regret_fixed": 0.3662,
             "m_tau_median": 2074.0,
             "m_tau_q10": 1440.0,
             "m_tau_q90": 3874.0,
-            "at_cap": 0.155,
+            "at_cap": 0.1667,
             "below_target": 0,
             "runs": 600,
-            "cost_cert": 0.2848,
-            "regret_at_least_5pp": 0.1601,
-            "regret_1_to_5pp": 0.2657,
-            "regret_below_1pp": 0.4632,
+            "cost_cert": 0.2851,
+            "regret_at_least_5pp": 0.1597,
+            "regret_1_to_5pp": 0.2672,
+            "regret_below_1pp": 0.4605,
             "m_tau_at_least_5pp": 1728.0,
             "m_tau_1_to_5pp": 2074.0,
             "m_tau_below_1pp": 2987.0
@@ -1081,18 +1081,18 @@
           {
             "T": 100000,
             "m_dagger": 6175,
-            "regret_cert": 0.2118,
-            "regret_fixed": 0.2398,
+            "regret_cert": 0.2131,
+            "regret_fixed": 0.2408,
             "m_tau_median": 3585.0,
             "m_tau_q10": 1440.0,
             "m_tau_q90": 6175.0,
-            "at_cap": 0.2067,
+            "at_cap": 0.2117,
             "below_target": 0,
             "runs": 600,
-            "cost_cert": 0.2441,
-            "regret_at_least_5pp": 0.08,
-            "regret_1_to_5pp": 0.2182,
-            "regret_below_1pp": 0.3249,
+            "cost_cert": 0.2433,
+            "regret_at_least_5pp": 0.0795,
+            "regret_1_to_5pp": 0.2193,
+            "regret_below_1pp": 0.327,
             "m_tau_at_least_5pp": 2074.0,
             "m_tau_1_to_5pp": 3585.0,
             "m_tau_below_1pp": 6175.0
@@ -1100,37 +1100,37 @@
           {
             "T": 200000,
             "m_dagger": 9837,
-            "regret_cert": 0.1188,
-            "regret_fixed": 0.1893,
-            "m_tau_median": 4302.0,
+            "regret_cert": 0.1192,
+            "regret_fixed": 0.1894,
+            "m_tau_median": 5163.0,
             "m_tau_q10": 1440.0,
             "m_tau_q90": 9837.0,
-            "at_cap": 0.1767,
+            "at_cap": 0.185,
             "below_target": 0,
             "runs": 600,
-            "cost_cert": 0.1988,
-            "regret_at_least_5pp": 0.0438,
-            "regret_1_to_5pp": 0.1622,
-            "regret_below_1pp": 0.2482,
-            "m_tau_at_least_5pp": 2281.5,
+            "cost_cert": 0.2009,
+            "regret_at_least_5pp": 0.0403,
+            "regret_1_to_5pp": 0.1617,
+            "regret_below_1pp": 0.2627,
+            "m_tau_at_least_5pp": 2074.0,
             "m_tau_1_to_5pp": 6196.0,
-            "m_tau_below_1pp": 7436.0
+            "m_tau_below_1pp": 8924.0
           },
           {
             "T": 500000,
             "m_dagger": 18191,
-            "regret_cert": 0.0797,
-            "regret_fixed": 0.1395,
+            "regret_cert": 0.0795,
+            "regret_fixed": 0.1394,
             "m_tau_median": 10709.0,
             "m_tau_q10": 1728.0,
             "m_tau_q90": 18191.0,
-            "at_cap": 0.2317,
+            "at_cap": 0.23,
             "below_target": 0,
             "runs": 600,
-            "cost_cert": 0.1872,
+            "cost_cert": 0.1864,
             "regret_at_least_5pp": 0.0174,
-            "regret_1_to_5pp": 0.0823,
-            "regret_below_1pp": 0.1817,
+            "regret_1_to_5pp": 0.081,
+            "regret_below_1pp": 0.1819,
             "m_tau_at_least_5pp": 2281.5,
             "m_tau_1_to_5pp": 10709.0,
             "m_tau_below_1pp": 18191.0
@@ -1138,33 +1138,33 @@
           {
             "T": 1000000,
             "m_dagger": 28937,
-            "regret_cert": 0.0436,
-            "regret_fixed": 0.1108,
+            "regret_cert": 0.0475,
+            "regret_fixed": 0.1107,
             "m_tau_median": 10709.0,
             "m_tau_q10": 1728.0,
             "m_tau_q90": 28937.0,
-            "at_cap": 0.2033,
+            "at_cap": 0.205,
             "below_target": 0,
             "runs": 600,
             "cost_cert": 0.1571,
             "regret_at_least_5pp": 0.0095,
-            "regret_1_to_5pp": 0.0496,
-            "regret_below_1pp": 0.1583,
+            "regret_1_to_5pp": 0.0493,
+            "regret_below_1pp": 0.1577,
             "m_tau_at_least_5pp": 2489.0,
             "m_tau_1_to_5pp": 12851.0,
             "m_tau_below_1pp": 28937.0
           }
         ],
-        "slope_regret_cert": -0.564,
-        "slope_regret_fixed": -0.394,
-        "slope_m_tau": 0.584,
+        "slope_regret_cert": -0.548,
+        "slope_regret_fixed": -0.395,
+        "slope_m_tau": 0.589,
         "slope_m_dagger": 0.672,
         "below_target": 0,
         "runs": 3600,
         "slope_regret_by_margin": {
-          "at_least_5pp": -0.933,
-          "1_to_5pp": -0.544,
-          "below_1pp": -0.378
+          "at_least_5pp": -0.935,
+          "1_to_5pp": -0.546,
+          "below_1pp": -0.374
         },
         "m_tau_1M_by_margin": {
           "at_least_5pp": 2489.0,
@@ -1731,17 +1731,17 @@
       "pooled": {
         "thrift_agreement": {
           "runs": 24000,
-          "ahead": 0.8477,
+          "ahead": 0.8479,
           "tied": 0.0494
         },
         "thrift_accuracy": {
           "runs": 24000,
-          "ahead": 0.8158,
+          "ahead": 0.817,
           "tied": 0.046
         },
         "camvo_agreement": {
           "runs": 24000,
-          "ahead": 0.8434,
+          "ahead": 0.844,
           "tied": 0.0004
         },
         "camvo_accuracy": {
@@ -1755,25 +1755,25 @@
           "mmlupro": 1.956,
           "headlines": 1.666,
           "agnews": 1.118,
-          "nqopen": 3.04
+          "nqopen": 3.029
         },
         "thrift_accuracy": {
           "mmlupro": 0.694,
           "headlines": 0.212,
           "agnews": 0.127,
-          "nqopen": 2.05
+          "nqopen": 1.991
         },
         "camvo_agreement": {
           "mmlupro": 6.368,
           "headlines": 2.718,
           "agnews": 0.924,
-          "nqopen": 5.917
+          "nqopen": 5.936
         },
         "camvo_accuracy": {
           "mmlupro": 2.22,
           "headlines": 0.069,
           "agnews": 0.22,
-          "nqopen": 4.168
+          "nqopen": 4.115
         }
       }
     }
@@ -1821,10 +1821,10 @@
         "certified_cost_ratio": 0.693
       },
       "nqopen": {
-        "camvo_best_median_agreement": 92.65,
+        "camvo_best_median_agreement": 92.602,
         "camvo_chi": 0.999,
         "camvo_k_min": 3,
-        "camvo_benchmark_queried": 0.782,
+        "camvo_benchmark_queried": 0.784,
         "certified_first_alpha_above_95": 0.88,
         "certified_agreement": 96.438,
         "certified_cost_ratio": 0.389
@@ -1910,27 +1910,27 @@
             "camvo": 0.99
           },
           "0.73": {
-            "thrift": 0.69,
+            "thrift": 0.715,
             "exploration_share": 0.904,
             "camvo": 0.99
           },
           "0.74": {
-            "thrift": 0.895,
+            "thrift": 0.92,
             "exploration_share": 0.905,
             "camvo": 0.985
           },
           "0.75": {
             "thrift": 0.965,
             "exploration_share": 0.919,
-            "camvo": 0.885
+            "camvo": 0.875
           },
           "0.76": {
-            "thrift": 0.94,
+            "thrift": 0.935,
             "exploration_share": 0.904,
-            "camvo": 0.555
+            "camvo": 0.54
           },
           "0.77": {
-            "thrift": 0.87,
+            "thrift": 0.865,
             "exploration_share": 0.601
           },
           "0.70": {
